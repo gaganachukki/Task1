@@ -1,0 +1,109 @@
+1. What is the difference between var, let, and const?
+Var can be Redeclared and Reassigned
+Let can be Reassigned but we cannot Redeclare
+Const The value is constant cant be reassigned and Redeclared
+
+2. Which keyword allows redeclaration and why?
+The var keyword allows for redeclaration and reassign within the same scope
+
+3. Which keyword allows reinitialization?
+both var and Let Keywords allows reinitialization, but Let cant be Redeclared
+
+4. Which keyword does not allow redeclaration and reinitialization?
+Const Keyword does not allow redeclaration and reinitialization
+
+5. Why should const be used for fixed values?
+Using const for fixed values is best practice in javascript to prevent Accidental Reassignment or redeclaration(constant)
+
+6. What error occurs when redeclaring a let variable?
+SyntaxError: Identifier 'a' has already been declared
+
+7. What error occurs when reassigning a const variable?
+SyntaxError: Identifier 'a' has already been declared
+
+8. Which keyword is preferred in modern JavaScript and why?
+In modern JavaScript, const is the preferred keyword for most declarations, followed by let. We use const by default for every variable. and we use let only if you know the variable's value must be reassigned.
+
+9. Can const be declared without initialization? Explain.
+No, const cannot be declared without initialization. Any attempt to declare a const variable without immediately assigning it a value will give a SyntaxError
+
+10. When should var be avoided?
+In modern JavaScript, the use of var is should be avoided, because var, you can name two different variables the exact same thing by mistake, and JavaScript won't warn you. It will just overwrite the first one. let and const will give you an error immediately so we can fix it.
+
+11. 11. Predict the output:
+var a = 10;
+a = 20;
+var a = 30;
+console.log(a);
+output : 30
+
+12. Predict the output:
+let b = 5;
+b = 15;
+console.log(b);
+output : 15
+
+13. Identify the error:
+let x = 10;
+let x = 20;
+answer : syntax error , beacause Let cant be Redeclared 
+
+14. Identify the error:
+const y = 50;
+y = 100;
+TypeError: Assignment to constant variable. We cant reassign and redeclare to const variable.
+
+15. Write a program using var to show redeclaration.
+var a = 10;
+var a = 99;
+console.log(a);
+output : 99
+
+16. Write a program using let to show reinitialization.
+let c = 33;
+c= 55;
+console.log(c); 
+output: 55 , Let can be reassigned.
+
+17. Write a program using const and explain why value cannot change.
+const don = 55;
+don = 2000; 
+console.log(don);
+ output: TypeError: Once a value is assigned, it cannot be reassigned or redeclared. const creates a variable whose reference is locked.
+
+18. Convert var to let where applicable.
+
+Replace var with let where reassignment happens.
+
+19. Convert var to const where applicable.
+
+Replace var with const where value never change.
+
+20. Write your own example for var, let, and const.
+
+var:
+
+var a = 10;
+a = 20; //Reassign
+var a = 99; //Redeclare
+console.log(a);
+output : 99
+
+let : 
+
+let c = 33;
+c= 55;
+console.log(c); 
+output: 55 , Let can be reassigned. let cant be redeclared
+
+const:
+const a = 55; 
+a = 2000;  // it shows TypeError
+console.log(a);
+
+output : typeerror
+
+const a = 66;
+console.log(a); 
+
+output: 66
